@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Hamza 👋
 
-<!--
-**hamzasalgin685-boop/hamzasalgin685-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at Düzce University.
 
-Here are some ideas to get you started:
+I'm interested in software engineering, game development, and building interactive applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- **Heart of Sin:** An independently developed 2D roguelike game built with Godot and GDScript.
+
+## Technologies & Tools
+- **Languages:** C, C++, Dart, GDScript
+- **Frameworks & Engines:** Flutter, Flame, Godot
+- **Tools:** Git, GitHub, Android Studio, Figma, Aseprite
+
+## Areas of Interest
+- Software Engineering
+- Game Development
+- Object-Oriented Programming
+- Game Systems & Architecture
+- Interactive Application Development
+
+## Featured Project
+[Heart of Sin](https://github.com/hamzasalgin685-boop/heart-of-sin)
+
